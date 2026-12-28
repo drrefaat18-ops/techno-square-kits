@@ -1,0 +1,15 @@
+{
+  "system-lock": {
+    "PreInvocation": [
+      { "type": "command", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./guard/guard.ps1 message", "timeout": 20 }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          { "type": "command", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ./guard/guard.ps1 tool", "timeout": 20 }
+        ]
+      }
+    ]
+  }
+}
