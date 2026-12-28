@@ -1,0 +1,24 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;color:#231F20;background:#d9d7cc;direction:rtl;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{position:relative;width:210mm;min-height:297mm;margin:0 auto 8mm;background:#fff;display:flex;flex-direction:column;break-after:page}
+.sheet:last-child{margin-bottom:0;break-after:auto}
+header{background:#231F20;color:#fff;padding:9mm 14mm;border-bottom:2mm solid #FFED10;display:flex;justify-content:space-between;align-items:center;gap:8mm}
+header h1{font-size:27pt;line-height:1.3}
+header p{font-size:14pt;margin-top:1mm}
+header img{height:19mm}
+main{flex:1;padding:9mm 14mm;font-size:15pt;line-height:1.7}
+h2{font-size:19pt;margin:6mm 0 2mm;padding-right:4mm;border-right:2mm solid #FFED10}
+main>h2:first-child{margin-top:0}
+main p,main ul,main ol,main table{margin-bottom:3mm}
+main ul,main ol{padding-right:8mm}
+main li::marker{font-weight:700}
+main img{max-width:100%}
+small{color:#585858;font-size:12pt}
+table{width:100%;border-collapse:collapse;font-size:13pt}
+th{background:#231F20;color:#fff;text-align:right;padding:2mm 3mm}
+td{border-bottom:.3mm solid #585858;padding:2mm 3mm;vertical-align:top}
+.note{background:#231F20;color:#fff;border-right:3mm solid #FFED10;padding:4mm 6mm;margin:4mm 0;font-weight:700}
+.tata{align-self:flex-end;flex:none;height:62mm;margin:0 0 4mm 12mm}
+footer{background:#231F20;color:#fff;text-align:center;padding:3mm;font-size:12pt}
+@media print{body{background:#fff}.sheet{margin:0}}
